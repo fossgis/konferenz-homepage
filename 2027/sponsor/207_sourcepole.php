@@ -61,6 +61,9 @@
 							<li>
 								<a href="https://mastodon.online/@sourcepole@fosstodon.org" target="_blank"><i class="fab fa-mastodon"></i></a>
 							</li>
+							<li>
+								<a href="https://www.linkedin.com/company/sourcepole/" target="_blank"><i class="fab fa-linkedin"></i></a>
+							</li>
 				
 						</ul>
 					</div>
