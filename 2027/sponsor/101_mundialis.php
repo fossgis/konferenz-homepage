@@ -32,7 +32,7 @@
 			<h3>mundialis GmbH & Co. KG</h3>
 			<p>mundialis ist ein 2015 gegründetes Geoinformatik-Unternehmen mit Sitz in Bonn. Wir verbinden Geoinformatik, Fernerkundung und Datenanalyse und entwickeln cloudbasierte Prozessierungs- und Analyseketten für Geodaten, insbesondere für Copernicus-Satellitendaten und Luftbildarchive. Die Ergebnisse stellen wir als Karten, Datenpakete und Webdienste bereit.
  
-Auf Basis Freier und Open-Source-Software wie GRASS GIS, actinia und QGIS entwickeln wir maßgeschneiderte Geodatenlösungen für unsere Kunden. Damit analysieren und beobachten wir städtische und ökologische Veränderungen, etwa Bodenversiegelung, Baumbestand und Waldgesundheit. Unsere transparenten und nachvollziehbaren Methoden schaffen belastbare Entscheidungsgrundlagen und stärken die digitale Souveränität. Als Mitglied der Open Source Business Alliance bringen wir unsere Weiterentwicklungen in die Community ein und unser Qualitäts- und Umweltmanagement ist nach ISO 9001 und ISO 14001 zertifiziert.</p>
+Auf Basis Freier und Open-Source-Software wie GRASS GIS, actinia und QGIS entwickeln wir maßgeschneiderte Geodatenlösungen für unsere Kunden. Damit analysieren und beobachten wir städtische und ökologische Veränderungen, etwa Bodenversiegelung, Baumbestand und Waldgesundheit. Unsere transparenten und nachvollziehbaren Methoden schaffen belastbare Entscheidungsgrundlagen und stärken die digitale Souveränität. Als Mitglied der Open Source Business Alliance (OSBA) und des FOSSGIS e.V. bringen wir unsere Weiterentwicklungen in die GIS-Community ein und unser Qualitäts- und Umweltmanagement ist nach ISO 9001 und ISO 14001 zertifiziert.</p>
 			</div>
 
 			<div class="col-lg-3">

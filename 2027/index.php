@@ -139,6 +139,12 @@ Die Themen Geodateninfrastrukturen, Geodatenmanagement,  Geoprocessing, Geodaten
 			<img src="./img/s/206_GIS-Consult_Logo.png" alt="GIS-Consult">
 			</a>
 			</li>
+			<li class="tile silver">
+			<a href="sponsor/207_sourcepole.php" target="_blank">
+			<img src="./img/s/207_sourcepole.png" alt="sourcepole">
+			</a>
+			</li>
+
 			</ul>
 
 <!--			
@@ -147,11 +153,6 @@ Die Themen Geodateninfrastrukturen, Geodatenmanagement,  Geoprocessing, Geodaten
 			<img src="./img/s/203_LGV_HH.png" alt="LGV">
 			</a>
 			</li>	
-			<li class="tile silver">
-			<a href="sponsor/204_sourcepole.php" target="_blank">
-			<img src="./img/s/204_sourcepole.png" alt="sourcepole">
-			</a>
-			</li>
 
 			<li class="tile silver">
 			<a href="sponsor/206_geoSYS.php" target="_blank">
