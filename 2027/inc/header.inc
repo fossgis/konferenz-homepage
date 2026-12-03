@@ -14,9 +14,9 @@
 		<li id="navHome">
 			<a href="./">Startseite</a>
 		</li>
-		<li id="navCall">
+<!--			<li id="navCall">
 		<a href="./callforpapers/">Call for Participation</a>
-		</li>
+		</li>-->
 		<li id="navProgramm">
 		<a href="./programm/">Programm</a>
 		</li>
@@ -32,7 +32,7 @@
 		<li id="navhelfen">
 			<a href="./helfen/">Helfen</a>
 		</li>
-<!--		<li id="navTeam">
+		<li id="navTeam">
 			<a href="./team/team.php">Team</a>
 		</li>
 		<!--	<li id="navExpo">

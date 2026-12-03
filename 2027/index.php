@@ -9,6 +9,8 @@
 	<link rel="stylesheet" href="./css/base.css">
 	<link rel="stylesheet" href="./css/print.css" media="print">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+<link rel="stylesheet" type="text/css" href="https://pretix.eu/fossgis/2027/widget/v2.css" crossorigin>
+<script type="text/javascript" src="https://pretix.eu/widget/v2.de.js" async crossorigin></script>
 
 </head>
 
@@ -301,6 +303,16 @@ Die Themen Geodateninfrastrukturen, Geodatenmanagement,  Geoprocessing, Geodaten
 			
 			<h3 ID="Sponsoring" name="Sponsoring">Werden Sie Sponsor!</h3> 
            	  	  <p>Sie möchten die FOSSGIS-Konferenz mit einem Sponsoring unterstützen? Sie finden Informationen zum Sponsoring und zur Firmenausstellung in der <a href="https://files.fossgis.de/Konferenz/2027/Sponsoreninformationen_FOSSGIS-2027.pdf" target="_blank" >Sponsoringbroschüre</a>. Für die Vereinbarung eines Sponsorings oder für Fragen schreiben Sie eine <a href="mailto:konferenz-orga@fossgis.de? subject=Konferenz_Sponsoring_vereinbaren">Mail</a> an das Konferenzorganisationsteam.</p>
+
+<!--
+<pretix-widget event="https://pretix.eu/fossgis/2027/"single-item-select="button" items="1190863"></pretix-widget>
+<noscript>
+   <div class="pretix-widget">
+        <div class="pretix-widget-info-message">
+            JavaScript ist in Ihrem Browser deaktiviert. Um unseren Ticketshop ohne JavaScript aufzurufen, klicken Sie bitte <a target="_blank" rel="noopener" href="https://pretix.eu/fossgis/2027/">hier</a>.
+        </div>
+    </div>
+</noscript>-->
 		
 
   

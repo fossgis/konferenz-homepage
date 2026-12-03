@@ -16,28 +16,28 @@
 <body id="programm">
 	<?php include "../inc/header.inc"; ?>
 
-<!--   <h2>Vortragsaufzeichnungen</h2>
-	<p>Die Vorträge und Demosessions der FOSSGIS 2025 sind aufgezeichnet und veröffentlicht:</p>
+   <h2>Vortragsaufzeichnungen</h2>
+	<p>Die Vorträge und Demosessions der FOSSGIS 2026 sind aufgezeichnet und veröffentlicht:</p>
 		<ul>
-			<li> <a href="https://pretalx.com/fossgis2025/schedule/" target="_blank" rel="noopener nofollow">Konferenz-Programm</a></p>
+			<li> <a href="https://pretalx.com/fossgis2026/schedule/" target="_blank" rel="noopener nofollow">Konferenz-Programm</a></p>
 			</li>
-			<li> <a href="https://media.ccc.de/c/fossgis2025" target="_blank" rel="noopener nofollow">media.ccc.de/fossgis2025</a></p>
+			<li> <a href="https://media.ccc.de/search/?q=FOSSGIS+2026" target="_blank" rel="noopener nofollow">media.ccc.de/fossgis2026</a></p>
 			</li>
-			<li> <a href="https://av.tib.eu/series/1220/fossgis+konferenz+2022+online+event+09+12+marz+2022" target="_blank" rel="noopener nofollow">TIB</a></p>
+			<li> <a href="https://av.tib.eu/publisher/FOSSGIS_e.V." target="_blank" rel="noopener nofollow">TIB</a></p>
 			</li>
 			<li> <a href="https://www.youtube.com/user/fossgis" target="_blank" rel="noopener nofollow">YouTube</a></p>
 			</li>
-		</ul>-->
+		</ul>
 
-<!--	<h2 id="Tagungsband" name="Tagungsband"class="Tagungsband">Tagungsband</h2>
-	<p>Der Tagungsband zur Konferenz steht <a href="https://files.fossgis.de/Konferenz/2025/fossgis_tagungsband_2025_digital.pdf">als PDF zum Download</a> zur Verfügung.-->
+	<h2 id="Tagungsband" name="Tagungsband"class="Tagungsband">Tagungsband</h2>
+	<p>Der Tagungsband zur Konferenz steht <a href="https://files.fossgis.de/Konferenz/2026/fossgis_tagungsband_2026_digital.pdf">als PDF zum Download</a> zur Verfügung.
 
 		
 
-	<h3>FOSSGIS-Konferenz im Livestream</h3>
-	<p>Die FOSSGIS 2026 wird auch im Livestream übertragen: <a href="https://media.ccc.de/"> https://media.ccc.de/c/fossgis2026</a>. Hier stehen keine Möglichkeiten zur Interaktion mit anderen Teilnehmer:innen zur Verfügung, dafür bitte Onlineticket buchen. Wer ein Konferenzticket hat, findet den Zugangslink zur Online-Platform im Bestelllink.</p>
+<!--	<h3>FOSSGIS-Konferenz im Livestream</h3>
+	<p>Die FOSSGIS 2026 wird auch im Livestream übertragen: <a href="https://media.ccc.de/"> https://media.ccc.de/c/fossgis2026</a>. Hier stehen keine Möglichkeiten zur Interaktion mit anderen Teilnehmer:innen zur Verfügung, dafür bitte Onlineticket buchen. Wer ein Konferenzticket hat, findet den Zugangslink zur Online-Platform im Bestelllink.</p>-->
 	
-	<h2>Programm FOSSGIS 2026</h2>
+<!--	<h2>Programm FOSSGIS 2026</h2>
 
     <ul>
 	<li><p><b>Direkter Link zum Programm:</b> <a href="https://pretalx.com/fossgis2026/schedule/" target="_blank" rel="noopener nofollow">https://pretalx.com/fossgis2026/schedule/</a></li>
@@ -45,7 +45,7 @@
 	<li><p><b>Highlights:</b> <a href="https://pretalx.com/fossgis2026/featured/" target="_blank">https://pretalx.com/fossgis2026/featured/</a></p></li>
 	<li><p><b>Apps:</b> <a href="./programm/APPs.php#FahrplanAPP"target="_blank">Fahrplan APP</a> und <a href="./programm/APPs.php#QFieldAPP" target="_blank">QField-FOSSGIS2026-App</a></p></li>
 <!--	<li><p><b>Livestream:</b> <a href="https://media.ccc.de/c/fossgis2026">Media.ccc.de</a></p></li>-->
-	<li><p><b>Tagungsband:</b>  <a href="https://files.fossgis.de/Konferenz/2026/fossgis_tagungsband_2026_digital.pdf">digitale PDF-Version</a>
+<!--	<li><p><b>Tagungsband:</b>  <a href="https://files.fossgis.de/Konferenz/2026/fossgis_tagungsband_2026_digital.pdf">digitale PDF-Version</a>
 	<li><p><b>Community Voting:</b> fast 200 Teilnehmende haben sich beteiligt, Vielen Dank!</li>
 	<li><p><b>Call for Participation</b> zum Nachlesen: <a href="https://fossgis-konferenz.de/2026/callforpapers/">2026/callforpapers/</a></p></li>
 	</ul>
@@ -93,7 +93,7 @@
 
 	
 
-	<p>Die Einreichungsfrist für Beiträge zum Programm ist vorbei. 
+<!--	<p>Die Einreichungsfrist für Beiträge zum Programm ist vorbei. 
 	Hier ist der <a href="https://fossgis-konferenz.de/2026/callforpapers/">Call for Participation</a> zum Nachlesen verlinkt.<br> 
 
 <!--	<h3 id="CV" name="CV"class="Programm">Community Voting</h3>
@@ -104,7 +104,7 @@
 	 3. Einreichungen anschauen und bewerten - dies kann in Etappen erfolgen.<br>
 	</ul>-->
 
-	<p>Danke an alle, die beim Community Voting mitgemacht haben. Das Ergebnis wurde vom Programm-Komitee als Meinungsbild aus der Community in die Bewertung einbezogen.</p>
+<!--	<p>Danke an alle, die beim Community Voting mitgemacht haben. Das Ergebnis wurde vom Programm-Komitee als Meinungsbild aus der Community in die Bewertung einbezogen.</p>
 
 <!--<p> Freuen Sie sich schon jetzt auf ein spannendes Programm, dieses wird noch vor Weihnachten 2025 hier veröffentlicht.</p>-->
 
