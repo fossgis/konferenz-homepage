@@ -23,7 +23,7 @@
 	<section class="section">
 		<div class="container">
 			
-			<img src="./img/s/206_GIS-Consult_weiss-blau.png" 
+			<img src="./img/s/206_GIS-Consult_Logo.png" 
 				class="sp-logo" 
 				alt="Firmenlogo">
 			
@@ -32,7 +32,7 @@
 					<h3>GIS Consult</h3>
 
 					<p>GIS Consult GmbH - Ihr Partner für nachhaltige Geodatenlösungen und anspruchsvolle GIS- und Datenbankprojekte. Ob Standard- oder individuelle Lösungen - beim Thema OpenSource (rund um QGIS, GeoServer und PostGIS) stehen wir für Innovation und Nachhaltigkeit.</p>
-<p>Seit über 30 Jahren bündeln wir die Expertise von aktuell mehr als 100 Mitarbeitenden an vier Standorten. Wir bieten Beratung, Implementierung, Schulungen sowie Support und Hosting für Geoportale, Planauskünfte und Infrastrukturkataster. Zu unseren Kunden zählen Unternehmen aus den Bereichen Verwaltung, Immobilienwirtschaft, Industrie und Versorgung.<br>
+<p>Seit über 30 Jahren bündeln wir die Expertise von aktuell mehr als 100 Mitarbeitenden an vier Standorten. Wir bieten Beratung, Implementierung, Schulungen sowie Support und Hosting für Geoportale, Planauskünfte und Infrastrukturkataster. ZZu unseren Kunden zählen Unternehmen aus den Bereichen Verwaltung, Immobilienwirtschaft, Straßenmanagement, Industrie und Versorgung.<br>
 Standorte: Haltern am See, Kiel, Erfurt und Hasselt (Belgien).</p>
 
 					

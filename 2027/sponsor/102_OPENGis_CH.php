@@ -12,7 +12,7 @@
 	<link rel="stylesheet" href="./css/base.css">
 	<link rel="stylesheet" href="./css/expo.css">
 	<link rel="stylesheet" href="./css/print.css" media="print">
-	<link rel="stylesheet" href="./fontawesome/css/all.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
 
 </head>
 
@@ -23,7 +23,7 @@
 	<section class="section">
 		<div class="container">
 			
-			<img src="./img/s/002_QFieldCloud-by-OpenGIS.png" 
+			<img src="./img/s/102_QFieldCloud.png" 
 				class="sponsor-logo" 
 				alt="Firmenlogo">
 			
@@ -31,19 +31,13 @@
 				<div class="col-lg-9 mb-4 mb-lg-0 mt-3">
 				<h3>OPENGIS.ch GmbH</h3>
 
-				<p><b>Wir sind Software-Entwickler, leitende Architekten mit Full-Stack Erfahrung und Geodaten-Ninjas! Open Source</b> ist unser Ding und unsere Produkte sind dazu gemacht, <b>nachhaltig zu wachsen!</b></a>.</p>
+				<p>Wir sind Software-Entwickler, Architekten mit Full-Stack-Erfahrung und Geodaten-Ninjas! Als Kernentwickler von QField und QFieldCloud bringen wir GIS-Daten direkt ins Feld: präzise mobile Erfassung, auch offline, Echtzeit-Synchronisation und klares Nutzer- und Rollenmanagement.</p>
 
-				<p>Mit <b>jahrelanger Open-Source-Erfahrung</b> planen und entwickeln wir <b>personalisierte GIS-Lösungen</b> als <b>Desktop-, Web- oder Mobilapplikationen</b> für Organisationen, den öffentlichen Sektor und Ingenieurbüros – <b>kosteneffizient, massgeschneidert, von A bis Z und in der Nähe</b>.</p>
+				<p>Von massgeschneiderten Plugins bis zu tiefgehenden Workflow-Automatisierungen: Wir passen QField exakt an eure Anforderungen an, integrieren es nahtlos in bestehende Systeme und machen GIS mobil und Unternehmen produktiver. Dazu entwickeln wir Desktop- und Weblösungen sowie Erweiterungen in QGIS selbst.</p>
 
-				<p>Ob komplexe Integrationen von räumlichen Datenbanken, die Entwicklung von Plug-ins oder Webapplikationen, minimale Geodatenmodelle oder Korrekturen und Erweiterungen in QGIS selbst: <b>Wir lieben langfristige und qualitative Lösungen</b> und übernehmen darum gerne <b>Verantwortung für das, was wir tun</b>. Darauf geben wir unser Ninja-Ehrenwort – oder einen <b>Support-Vertrag mit SLA.</b></p>
-				
-				<p>	Wir sind stolz auf unsere Arbeit, aber noch wichtiger ist, dass auch unsere Kunden von uns überzeugt sind. Die Deutsche Bahn, das Deutsche Archäologische Institut, die National Land Survey of Finland, das Bundesamt für Umwelt, mehrere Kantone und viele weitere Auftraggeber sind sich einig: <b>OPENGIS.ch ist der ideale Partner, wenn es um Open-Source Projekte geht.</b></p>
-				
-				<p><b>QField & QFieldCloud</b> – die Basis für massgeschneiderte GIS-Workflows</p>
-
-				<p>Mit QField und QFieldCloud bringen wir <b>GIS-Daten direkt in den Ausseneinsatz</b> – effizient, nahtlos und flexibel. QField ermöglicht die <b>präzise mobile Datenerfassung</b>, während QFieldCloud für eine <b>reibungslose Synchronisierung und Zusammenarbeit</b> sorgt. Teams können erfasste Daten in Echtzeit austauschen, Änderungen nachverfolgen und durch ein klares Nutzer- und Rollenmanagement geordnet zusammenarbeiten.</p>
+				<p>Wir lieben langfristige, qualitative Lösungen und übernehmen Verantwortung. Darauf geben wir unser Ninja-Ehrenwort oder einen Support-Vertrag mit SLA.</p>
 	
-				<p>Unsere Lösungen <b>optimieren Workflows, reduzieren Fehler und sparen Zeit</b>, indem sie bestehende Systeme nahtlos integrieren. Egal ob <b>Offline-Datenerfassung, Live-Synchronisation</b> oder individuelle Erweiterungen – wir passen QField exakt an eure Anforderungen an. Von massgeschneiderten Plugins bis zu tiefgehenden Workflow-Automatisierungen: <b>Wir machen GIS mobil und Unternehmen produktiver.</b></b>
+				<p>Die Deutsche Bahn, das Deutsche Archäologische Institut, das Bundesamt für Umwelt, mehrere Kantone und viele weitere setzen auf uns: OPENGIS.ch ist der ideale Partner für Open-Source-Projekte.</b>
 
 
 
