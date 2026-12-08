@@ -93,8 +93,8 @@ Die Themen Geodateninfrastrukturen, Geodatenmanagement,  Geoprocessing, Geodaten
 			</a>
 			</li>
 			<li class="tile gold">
-			<!--<a href="sponsor/102_OPENGis_CH.php" target="_blank">-->
-			<img src="./img/s/102_QFieldCloud-by-OpenGIS.png" alt="opengis">
+			<a href="sponsor/102_OPENGis_CH.php" target="_blank">
+			<img src="./img/s/102_QFieldCloud.png" alt="opengis">
 			</a>
 			</li>
 			<li class="tile gold">
@@ -160,17 +160,21 @@ Die Themen Geodateninfrastrukturen, Geodatenmanagement,  Geoprocessing, Geodaten
 			<a href="sponsor/206_geoSYS.php" target="_blank">
 			<img src="./img/s/206_geoSYS_logo.png" alt="geoSYS">
 			</a>
-			</li>
+			</li>-->
+
+		
 
 
--->
-
-			</ul>
-
-<!-- 
 	<h4 id="Bronze" name="Bronze" class="highlight">Bronzesponsoren</h4>
 		<ul class="tiles">
 			<li class="tile bronze">
+<!-- 			<a href="sponsor/301_norBIT.php" target="_blank">-->
+			<img src="./img/s/301_norBIT.png" alt="norBIT">
+			</a>
+			</li>
+			</ul>
+
+<!-- 			<li class="tile bronze">
 			<a href="sponsor/301_latlon.php" target="_blank">
 			<img src="./img/s/301_latlon_Logo_neu.png" alt="latlon">
 			</a>
@@ -302,7 +306,7 @@ Die Themen Geodateninfrastrukturen, Geodatenmanagement,  Geoprocessing, Geodaten
 
 			
 			<h3 ID="Sponsoring" name="Sponsoring">Werden Sie Sponsor!</h3> 
-           	  	  <p>Sie möchten die FOSSGIS-Konferenz mit einem Sponsoring unterstützen? Sie finden Informationen zum Sponsoring und zur Firmenausstellung in der <a href="https://files.fossgis.de/Konferenz/2027/Sponsoreninformationen_FOSSGIS-2027.pdf" target="_blank" >Sponsoringbroschüre</a>. Für die Vereinbarung eines Sponsorings oder für Fragen schreiben Sie eine <a href="mailto:konferenz-orga@fossgis.de? subject=Konferenz_Sponsoring_vereinbaren">Mail</a> an das Konferenzorganisationsteam.</p>
+           	  	  <p>Sie möchten die FOSSGIS-Konferenz mit einem Sponsoring unterstützen? Sie finden Informationen zum Sponsoring und zur Firmenausstellung in der <a href="https://files.fossgis.de/Konferenz/2027/Informationen_finanzielle_Unterstuetzung_FOSSGIS2027.pdf" target="_blank" >Sponsoringbroschüre</a>. Für die Vereinbarung eines Sponsorings oder für Fragen schreiben Sie eine <a href="mailto:konferenz-orga@fossgis.de? subject=Konferenz_Sponsoring_vereinbaren">Mail</a> an das Konferenzorganisationsteam.</p>
 
 <!--
 <pretix-widget event="https://pretix.eu/fossgis/2027/"single-item-select="button" items="1190863"></pretix-widget>
