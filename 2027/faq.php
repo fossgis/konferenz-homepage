@@ -123,7 +123,7 @@ Lesen Sie die Hinweise unter <a href="https://fossgis-konferenz.de/2025/helfen/"
 	<h3>Sponsor</h3>
 		<ul>
 		<li><b>Ich möchte Sponsor werden.</b><br>
-		Hier finden Sie die <a href="https://files.fossgis.de/Konferenz/2027/Sponsoreninformationen_FOSSGIS-2027.pdf">Sponsoringbroschüre</a>. 
+		Hier finden Sie die <a href="https://files.fossgis.de/Konferenz/2027/Informationen_finanzielle_Unterstuetzung_FOSSGIS2027.pdf">Sponsoringbroschüre</a>. 
 		<li><b>Wie werde ich Sponsor?</b><br>
 		Bitte senden Sie eine Email mit Angabe der gewünschten Sponsoringkategorie sowie Ihr Logo, Kontakt, Social Media und Text per E-Mail an <a href="mailto:konferenz-orga@fossgis.de?subject=Sponsoring">konferenz-orga@fossgis.de</a>.</li>
 		<li><b>Drucksache-Fristen für Textbeitrag und Logo?</b><br>
@@ -132,7 +132,7 @@ Lesen Sie die Hinweise unter <a href="https://fossgis-konferenz.de/2025/helfen/"
 		Nein.</li>
 
 		<li><b>Wo finde ich weitere Informationen?</b><br>
-		In der <a href="https://files.fossgis.de/Konferenz/2027/Sponsoreninformationen_FOSSGIS-2027.pdf" target="_blanck">Sponsoringbroschüre 2027</a> sowie auf der <a href="./#Sponsoring" target="_blanck">Konferenzhomepage</a>.</li>
+		In der <a href="https://files.fossgis.de/Konferenz/2027/Informationen_finanzielle_Unterstuetzung_FOSSGIS2027.pdf" target="_blanck">Sponsoringbroschüre 2027</a> sowie auf der <a href="./#Sponsoring" target="_blanck">Konferenzhomepage</a>.</li>
 		</ul>
 
 	<h3>Aussteller</h3>
@@ -148,7 +148,7 @@ Lesen Sie die Hinweise unter <a href="https://fossgis-konferenz.de/2025/helfen/"
 		<li><b>Gibt es Ausstellerticket?</b><br>
 		Im Ausstellerpaket sind zwei Konferenz-Tickets enthalten. Diese werden rechtzeitig als Vouchercodes gesendet.</li>
 		<li><b>Wo finde ich weitere Informationen?</b><br>
-		In der <a href="https://files.fossgis.de/Konferenz/2027/Sponsoreninformationen_FOSSGIS-2027.pdf" target="_blanck">Sponsoringbroschüre 2027</a> sowie auf der <a href="./#Sponsoring" target="_blanck">Konferenzhomepage</a>.</li>
+		In der <a href="https://files.fossgis.de/Konferenz/2027/Informationen_finanzielle_Unterstuetzung_FOSSGIS2027.pdf" target="_blanck">Sponsoringbroschüre 2027</a> sowie auf der <a href="./#Sponsoring" target="_blanck">Konferenzhomepage</a>.</li>
 		</ul>
 
 	<h3>Medienpartnerschaft</h3>

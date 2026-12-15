@@ -76,12 +76,11 @@ Die Themen Geodateninfrastrukturen, Geodatenmanagement,  Geoprocessing, Geodaten
 			  <img src="./img/s/001_WhereGroup.jpg" alt="WhereGroup">
 			  </a>
 			</li>
-<!-- 			
 			<li class="tile platin">
-			  <a href="sponsor/003_dataport.php" target="_blank">
-			  <img src="./img/s/003_dataport.png" alt="Dataport">
+			  <a href="sponsor/002_dataport.php" target="_blank">
+			  <img src="./img/s/002_dataport.png" alt="Dataport">
 			  </a>
-			</li>-->
+			</li>
 			</ul>
 
 
@@ -168,7 +167,7 @@ Die Themen Geodateninfrastrukturen, Geodatenmanagement,  Geoprocessing, Geodaten
 	<h4 id="Bronze" name="Bronze" class="highlight">Bronzesponsoren</h4>
 		<ul class="tiles">
 			<li class="tile bronze">
-<!-- 			<a href="sponsor/301_norBIT.php" target="_blank">-->
+			<a href="sponsor/301_norBIT.php" target="_blank">
 			<img src="./img/s/301_norBIT.png" alt="norBIT">
 			</a>
 			</li>
