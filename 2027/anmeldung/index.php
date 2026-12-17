@@ -113,7 +113,7 @@ Sie erhalten Zugang zum Livestream der Vorträge mit Fragenfunktion und Chat der
 	<h3 id="Bildungszeit" name="Bildungszeit">Bildungszeit</h3>
 	<p>Bildungszeit, umgangssprachlich auch Bildungsurlaub, ist der gesetzliche Anspruch von Arbeitnehmer:innen, sich für anerkannte Weiterbildungen unter Fortzahlung des Gehalts freistellen zu lassen. In der Regel sind das fünf Arbeitstage pro Jahr. Die genauen Regeln legt das Bundesland fest, in dem sich Ihr Arbeitsort befindet. In Bayern gibt es bisher keinen gesetzlichen Anspruch auf Bildungszeit.</p>
 
-	<p>Das Orgateam beantragt die Anerkennung der FOSSGIS-Konferenz als Bildungszeit in mehreren Bundesländern. Die Verfahren unterscheiden sich von Land zu Land, und nicht überall werden Konferenzen als Bildungsveranstaltung anerkannt. Welche Bundesländer die Konferenz anerkannt haben und welche Unterlagen Sie für Ihren Antrag benötigen, finden Sie unter <a href="https://fossgis-konferenz.de/2027/anmeldung/bildungszeit.php">Anmeldung/Bildungszeit</a>.</p>
+	<p>Das Orgateam beantragt die Anerkennung der FOSSGIS-Konferenz als Bildungszeit in mehreren Bundesländern. Die Verfahren unterscheiden sich von Land zu Land, und nicht überall werden Konferenzen als Bildungsveranstaltung anerkannt. Welche Bundesländer die Konferenz anerkannt haben und welche Unterlagen Sie für Ihren Antrag benötigen, finden Sie unter <a href="../2027/anmeldung/bildungszeit.php">Anmeldung/Bildungszeit</a>.</p>
 	
 
 	<h3>Sie haben Fragen?</h3>

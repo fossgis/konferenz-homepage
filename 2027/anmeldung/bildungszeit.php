@@ -48,22 +48,23 @@ Der Mehrwert besteht darin, dass der Arbeitnehmer:in pro Jahr bis zu 5 Tage Bild
 			<h3 id="Anerkennung" name="Anerkennung">Anerkennung</h3>
 <p>Folgende Bundesländer erkennen die FOSSGIS-Konferenz als Bildungsurlaub an:</p>
 			<ul>
-			<li>folgt, sobald Anerkennungen da sind</li>	
-			</ul>		
-<!--			<li><b>Thüringen</b> - <a href="data/2024-12-02_Aenderungsbescheid_Anerkennung_Bildungsveranstaltung_TH.pdf">Download Anerkennungsbescheid</a>
+			<li><b>Thüringen</b> - <a href="data/2026-05-20_Aenderungsbescheid_Thueringen_Anerkennung_Bildungszeit_FOSSGIS2027.pdf">Download Anerkennungsbescheid</a>
 			</li>
-			<li><b>Niedersachsen</b> - <a href="data/2026-02-03_Anerkennung_Niedersachen_103777_b138717_fossgis e.v..pdf">Download Anerkennungsbescheid</a>, <a href="data/Teilnahmebestaetigung_Bildungszeit_Niedersachsen.pdf">Download Teilnahmebescheinigung</a>.
+			<li><b>Sachsen-Anhalt</b> - <a href="data/2024-12-03_Bescheid_Anerkennung_Bildungsveranstaltung_Sachsen-Anhalt.pdf">Download Anerkennungsbescheid</a>
+			</li>
+			<li>weitere folgen, sobald Anerkennung da ist</li>	
+			</ul>	
+<!--			<li><b>Niedersachsen</b> - <a href="data/2026-02-03_Anerkennung_Niedersachen_103777_b138717_fossgis e.v..pdf">Download Anerkennungsbescheid</a>, <a href="data/Teilnahmebestaetigung_Bildungszeit_Niedersachsen.pdf">Download Teilnahmebescheinigung</a>.
 			</li>	
 			<li><b>Rheinland-Pfalz</b> -- <a href="data/2026-02-15-Anerkennung_Bildungsveranstaltung_Rheinland-Pfalz.pdf">Download Anerkennungsbescheid</a>
 </li> 
-			<li><b>Sachsen-Anhalt</b> - <a href="data/2024-12-03_Bescheid_Anerkennung_Bildungsveranstaltung_Sachsen-Anhalt.pdf">Download Anerkennungsbescheid</a>
-			</li>
+			
 			<li><b>Schleswig-Holstein</b> - <a href="data/Anerkennungsbescheid_SH_13022026_document1872618.pdf">Download Anerkennungsbescheid</a></li>
 <li><b>Hamburg</b> - <a href="data/Anerkennung _HH_FOSSGIS 2026.pdf">Download Anerkennungsbescheid</a></li>
 
-			</ul>
+			</ul>-->
 			
-			<p>Nutzen Sie für Ihre Beantragung Ihrer Bildungsfreistellung beim Arbeitgeber den jeweils verlinkten Anerkennungsbescheid. Ihre Teilnahmebestätigung ist nach der Konferenz in Ihrer Bestellung downloadbar.</p>-->
+			<p>Nutzen Sie für Ihre Beantragung Ihrer Bildungsfreistellung beim Arbeitgeber den jeweils verlinkten Anerkennungsbescheid. Ihre Teilnahmebestätigung ist nach der Konferenz in Ihrer Bestellung downloadbar.</p>
 			
 			<h3 id="Antrag" name="Antrag" >im Antragsverfahren</h3>
 <p>Für folgende Bundesländer läuft die Beantragung für die Anerkennung der FOSSGIS-Konferenz als Bildungszeit:</p>
