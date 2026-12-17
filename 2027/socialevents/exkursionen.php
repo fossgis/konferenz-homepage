@@ -12,7 +12,7 @@
 	<link rel="stylesheet" href="./css/base.css">
 	<link rel="stylesheet" href="./css/expo.css">
 	<link rel="stylesheet" href="./css/print.css" media="print">
-	<link rel="stylesheet" href="./fontawesome/css/all.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
 
 </head>
 
@@ -50,17 +50,28 @@
 			
 		<h3 id="KartenMenschenWandel" name="KartenMenschenWandel">Exkursion - Karten, Menschen und Wandel in Heidelberg</h3>
 		<ul>
-		<li>Termine:
-			<ul>
-			<li>Mittwoch, 10.03.2027, 15:30 Uhr</li> ODER
+<!--		<li>Termine:
+			<ul>-->
+			<li>Mittwoch, 10.03.2027, 15:30 Uhr</li> <!--ODER
 			<li>Freitag, 12.03.2027, 15:30 Uhr</li>
-			</ul>
+			</ul>-->
 		</li>
 		<li>Treffpunkt/ Ort:  Brückenstrasse 26, 69120 Heidelberg</li>
 		<li>Betreuung: Lisa 
 		<li>Dauer: xx Minuten</li>
 		<li>Anmeldung erforderlich, Schutzgebühr: 5 EUR</li>
 		<li>Diese Tour folgt der Geschichte der Heidelberger Mapping-Community und ihrer Rolle in der OSM-Forschung. Außerdem schauen wir uns an, wie sich Heidelberg als eine der jüngsten Städte Deutschlands verändert. Studierende und Forschung prägen die Stadt, und auf ehemaligen US-Militärflächen entstehen neue Stadtquartiere. Unterwegs sprechen wir darüber, wie die Menschen diese Veränderungen erleben und was Karten über eine Stadt zeigen können und wo ihre Grenzen liegen.</li></ul>
+
+<h4 id="orangerStreifen" name="orangerStreifen" class="highlight"></h4>
+			
+		<h3 id="GeogrStadtfuehrung" name="GeogrStadtfuehrung">Geographische Stadtführung durch Heidelberg</h3>
+		<ul>
+		<li>Mittwoch, 10.03.2027, 15:30 Uhr</li> 
+		<li>Treffpunkt/ Ort:  Bismarckplatz <a href="https://www.openstreetmap.org/node/1712794581">an der Spaghettisäule</a></li>
+		<li>Betreuung: Dr. Richard Leiner 
+		<li>Dauer: 90 Minuten</li>
+		<li>Anmeldung erforderlich, Schutzgebühr: 5 EUR</li>
+		<li>Heidelberg ist Schloss und Romantik - und noch mehr: Auf der geographischen Stadtexkursion werfen wir einen Blick auf Geschichte, Stadtentwicklung, Übertourismus in der Altstadt, den Wissenschaftsstandort, die Hochwassersitzuntion und die lokalen Nachhaltigkeitsdebatten.. und was der Raum sonst noch zu bieten hat.</li></ul>
 
 		<h4 id="orangerStreifen" name="orangerStreifen" class="highlight"></h4>
 			
@@ -106,7 +117,7 @@ Hinweis: Die Exkursion kommt nur ab 20 Anmeldungen zustande. Dies wird am 22.02.
 		
 		<h4 id="orangerStreifen" name="orangerStreifen" class="highlight"></h4>
 				
-		<h4 id="Wanderung" name="Wanderung">Wanderung zum Schrießheimer Steinbruch</h4>
+		<h3 id="Wanderung" name="Wanderung">Wanderung zum Schrießheimer Steinbruch</h3>
 		<ul>
 		<li>Termin: Freitag, 12.03.2027, 16:45 Uhr
 		<li>Treffpunkt/ Ort: <a href="https://www.openstreetmap.org/?mlat=49.416722&mlon=8.671657#map=19/49.416722/8.671657" target=_blanck> audiMax Treppe Südausgang</a> </li>
@@ -144,10 +155,25 @@ Hinweis: Die Exkursion kommt nur ab 20 Anmeldungen zustande. Dies wird am 22.02.
 							<a href="mailto:konferenz-orga@fossgis.de">konferenz-orga@fossgis.de</a><br></h6>
 					</div>
 
-				</div>	
+				
+<div class="social-icon">
+						
+						<ul>
+
+							<li>
+								<a href="https://karte.openstreetmap.de/#map=16/49.41722/8.672462" target="_blank"><i class="fa-brands fa-openstreetmap"></i></a>
+							</li>
+
+
+						</ul>
+					</div>
 
 			</div>
 		</div>
+
+
+
+
 
 	</section>
 
