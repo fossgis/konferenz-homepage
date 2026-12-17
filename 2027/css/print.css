@@ -17,6 +17,7 @@ body {
 }
 
 nav .main,
+.schulungen,
 .hero {
 	display: none;
 }
