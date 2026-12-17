@@ -1,0 +1,58 @@
+/* Anmeldeseite (anmeldung/index.php) */
+/* Kontrast ≥ 4,5:1: dunkle Schrift auf FOSSGIS-Orange #ee7f00, weiße Schrift nur auf dunklerem #b35f00 */
+.kopf { background: #fff4e6; border-top: 5px solid #ee7f00; padding: 1em 1.2em; margin: 1em 0 2em; }
+.kopf h2 { margin: 0 0 .5em; }
+.kopf dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: .8em; margin: 0 0 1.2em; }
+.kopf dl > div { background: white; padding: .7em .9em; }
+.kopf dt { font-size: .8em; text-transform: uppercase; letter-spacing: .05em; color: #555; }
+.kopf dd { margin: .15em 0 0; }
+.kopf dd:first-of-type { font-size: 1.25em; font-weight: bold; }
+.kopf dd + dd { font-size: .9em; color: #555; }
+.kopf > p { font-weight: bold; margin: 0 0 1em; }
+
+.cta { display: inline-block; padding: .75em 1.5em; min-height: 44px; box-sizing: border-box; background: #b35f00; color: white !important; font-weight: bold; text-decoration: none !important; }
+.cta:hover, .cta:focus { background: #8a4900; }
+
+ol.wegweiser { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: .8em; list-style: none; padding: 0; margin: 1.2em 0 0; counter-reset: schritt; }
+ol.wegweiser li { counter-increment: schritt; position: relative; padding-left: 2.3em; }
+ol.wegweiser li::before { content: counter(schritt); position: absolute; left: 0; top: 0; font-weight: bold; }
+ol.wegweiser a { font-weight: bold; }
+
+/* Nummern vor den Überschriften zählen automatisch; "fertig" zeigt einen Haken */
+body { counter-reset: abschnitt; }
+h3.schritt { counter-increment: abschnitt; display: flex; align-items: center; gap: .5em; border-bottom: 1px solid #ee7f00; padding-bottom: .2em; margin-top: 2.2em; }
+h3.schritt::before { content: counter(abschnitt); flex: none; }
+h3.schritt.fertig::before { content: "✓"; }
+
+ol.wegweiser li::before, h3.schritt::before { display: inline-flex; justify-content: center; align-items: center; width: 1.8em; height: 1.8em; border-radius: 50%; background: #ee7f00; color: #222; }
+
+table.tickets, table.extras { border-collapse: collapse; width: 100%; margin: 1em 0; }
+table caption { text-align: left; font-weight: bold; padding-bottom: .4em; }
+table.tickets th, table.tickets td, table.extras th, table.extras td { border-bottom: 1px solid #ddd; padding: .45em .6em; text-align: left; vertical-align: top; }
+table.tickets thead th { border-bottom: 2px solid #ee7f00; }
+table.tickets tbody th, table.extras tbody th { font-weight: normal; }
+table.tickets td, table.tickets thead th + th { text-align: center; }
+table.tickets th[colspan] { background: #f4f4f4; font-weight: bold; text-align: left; }
+table.tickets tbody:first-of-type td { font-weight: bold; white-space: nowrap; }
+table.extras td { text-align: right; white-space: nowrap; font-weight: bold; }
+.hinweis, table small { color: #555; }
+table small { font-size: inherit; }
+table.tickets td small { font-weight: normal; white-space: normal; }
+@media (max-width: 420px) {
+	table.tickets { font-size: .9em; }
+	table.tickets tbody th { hyphens: auto; overflow-wrap: anywhere; }
+	table.tickets th, table.tickets td { padding: .45em .3em; }
+}
+
+.vertrauen { display: grid; grid-template-columns: repeat(3, 1fr); gap: .4em 1.5em; list-style: none; padding: .7em 1em; margin: 1em 0; background: #fafafa; border: 1px solid #eee; }
+.vertrauen li { padding-left: 1.3em; text-indent: -1.3em; }
+.vertrauen li::before { content: "✓"; display: inline-block; width: 1.3em; text-indent: 0; color: #2e7d32; font-weight: bold; }
+@media (max-width: 600px) { .vertrauen { grid-template-columns: 1fr; } }
+
+/* Leiste am Handy: klebt unten, bis der Ticketshop erreicht ist */
+.sticky-cta { display: none; }
+@media (max-width: 700px) {
+	html { scroll-padding-bottom: 5em; } /* damit die Leiste keine fokussierten Links verdeckt */
+	body#anmeldung .hero { display: none; }
+	.sticky-cta { display: flex; justify-content: space-between; align-items: center; gap: 1em; position: sticky; bottom: 0; background: white; border-top: 3px solid #ee7f00; padding: .5em 10px; margin: 0 -10px; box-shadow: 0 -2px 8px rgba(0,0,0,.1); }
+}

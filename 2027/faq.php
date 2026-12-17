@@ -42,7 +42,7 @@ Wenn Sie das Onlineticket buchen, bekommen Sie Zugang zum Livestream der Vorträ
 		<li><b>Kann ich für mein Ticket arbeiten?</b><br>
 		Ja, Sie arbeiten mindestens 10 Stunden für ein Ticket! Informationen finden Sie unter <a href="https://fossgis-konferenz.de/2027/helfen/">Helfen</a>.
 		
-		<!--Registrieren Sie sich im <a href="https://helfer.fossgis.de/">Helfersystem<a/> und geben Sie per <a href="mailto:helfer@fossgis.de?subject=Interesse_zu_helfen">E-Mail an das Helferteam</a> Bescheid, damit der Gutscheincode für ein Helfer:innenticket versendet werden kann.  
+		<!--Registrieren Sie sich im <a href="https://helfer.fossgis.de/">Helfersystem<a/> und geben Sie per <a href="mailto:helfen@fossgis.de?subject=Interesse_zu_helfen">E-Mail an das Helferteam</a> Bescheid, damit der Gutscheincode für ein Helfer:innenticket versendet werden kann.  
 Lesen Sie die Hinweise unter <a href="https://fossgis-konferenz.de/2025/helfen/">Helfen</a>.</li>-->
 		<li><b>Ich brauche mein Ticket nicht.</b><br>
 		Sie können Ihr Ticket bis 14 Tage vor der Konferenz stornieren. In der Bestellbestätigung, die Sie per E-Mail erhalten, finden Sie einen Link, über den Sie Ihre Bestellung ändern oder stornieren können. Ansonsten können Sie uns auch einfach eine E-Mail an <a href="mailto:konferenz-orga@fossgis.de?subject=Bestellung_FOSSGIS-Konferenz_aendern">konferenz-orga@fossgis.de</a> schreiben. Ab dem Zeitpunkt des Versandes der Informationen für Teinehmende, ist keine kostenfreie Stonierung mehr möglich.</li>
@@ -169,12 +169,12 @@ Lesen Sie die Hinweise unter <a href="https://fossgis-konferenz.de/2025/helfen/"
 		Das freut uns und wir unterstützen das mit einer kostenfreien Konferenz-Teilnahme. Bitte informieren Sie sich auf der <a href="../2027/helfen/">Konferenzhomepage/helfen</a>.</li>
 		<li><b>Was ist das Helfersystem/Engelsystem?</b><br>
 		Die Tätigkeiten während der Konferenz planen wir im Helfersystem, die sogenannten Schichten sind meist 1:30h bis 2:00h, oder auch länger. Sie buchen eine Schicht und übernehmen zur angegebenen Zeit die Aufgabe.<br>
-<!--Registrieren Sie sich im <a href="https://helfer.fossgis.de">Helfersystem<a/> und geben Sie per <a href="mailto:helfer@fossgis.de?subject=Interesse_zu_helfen">E-Mail an das Helferteam</a> Bescheid, damit der Gutscheincode für ein Helfer:innenticket versendet werden kann.  
+<!--Registrieren Sie sich im <a href="https://helfer.fossgis.de">Helfersystem<a/> und geben Sie per <a href="mailto:helfen@fossgis.de?subject=Interesse_zu_helfen">E-Mail an das Helferteam</a> Bescheid, damit der Gutscheincode für ein Helfer:innenticket versendet werden kann.  
 Lesen Sie die Hinweise unter <a href="https://fossgis-konferenz.de/2023/helfen/">Helfen</a>.</li>-->
 		<li><b>Brauche ich als Helfer:in ein Ticket?</b><br>
 		Ja, jede:r braucht ein Ticket. 
 				<!--Wenn Sie noch kein Ticket haben, erhalten Sie einen Gutscheincode für ein kostenfreies Helfer:innenticket. 
-				<!--Falls Sie noch keinen Code erhalten haben, wenden Sie sich per <a href="mailto:helfer@fossgis.de?subject=Gutscheincode_Helferticket">E-Mail an das Helferteam</a>.--></li>
+				<!--Falls Sie noch keinen Code erhalten haben, wenden Sie sich per <a href="mailto:helfen@fossgis.de?subject=Gutscheincode_Helferticket">E-Mail an das Helferteam</a>.--></li>
 		<li><b>Was wäre mein Job als Helfer:in?</b><br>
 		Wir benötigen Helfer:innen für Videoaufzeichnung, an der Technik, Sessionleitung, beim Catering sowie beim Auf- und Abbau. Genaue Beschreibungen der Aufgaben sind im Helfersystem zu finden. Das Konferenzorgateam bietet im Januar und Februar 2027, also zeitnah zur Konferenz Helfer:inneninformationstermine an.
 		<!--im <a href="https://helfer.fossgis.de">Helfersystem</a> zu finden.<br>
@@ -186,7 +186,7 @@ Alle anderen Aufgaben kann dir Helfer:in, die vor Dir die Schicht hatte, erklär
 		<li><b>Ich bin ein Tag vor Beginn bereits vor Ort oder bleibe länger. Gibt es Aufbau und Abbauschichten?</b><br>
 		Ja. Der Aufbau beginnt am Dienstag vor der Konferenz ab 13 Uhr, der Abbau wird am Freitagnachmittag nach dem Sektempfang starten.</li>
 		<!--<li><b>Ich bin Studierende und habe gelesen, dass ich kostenlos ein Workshop besuchen kann. Was muss ich machen?</b><br>
-		Einen Account im Helfersystem haben und 10 Stunden arbeiten. Du kommst zum Helfer-Stand und die Schichtkoordination kann einen Workshop für dich buchen. Der Workshop sollte von weniger als 10 bzw.15 zahlungspflichtigen Teilnehmenden gebucht worden sein. Wenn du dich für ein Workshop am Tag 1 interessierst, frage per E-Mail an <a href="mailto:helfer@fossgis.de?">helfer@fossgis.de</a>.</li>
+		Einen Account im Helfersystem haben und 10 Stunden arbeiten. Du kommst zum Helfer-Stand und die Schichtkoordination kann einen Workshop für dich buchen. Der Workshop sollte von weniger als 10 bzw.15 zahlungspflichtigen Teilnehmenden gebucht worden sein. Wenn du dich für ein Workshop am Tag 1 interessierst, frage per E-Mail an <a href="mailto:helfen@fossgis.de?">helfen@fossgis.de</a>.</li>
 		<li><b>Wo bekomme ich mein Helfer T-Shirt?</b><br>
 		Am Welcome-Desk bei der Anmeldung. Sag einfach, dass du Helfer:in bist und welche Größe Du bestellt hast.</li>
 		</ul> -->
