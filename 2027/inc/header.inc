@@ -7,7 +7,7 @@
 		<span class="amp">Heidelberg</span> <br>
 		<span class="main">9.–13. März 2027</span>
 	</h2>
-	<?php include __DIR__ . '/schulungen.inc'; $schulungenGezeigt = true; ?>
+<!--	<?php include __DIR__ . '/schulungen.inc'; $schulungenGezeigt = true; ?>-->
 </header>
 
 <nav>
