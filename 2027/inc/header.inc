@@ -21,9 +21,9 @@
 		<li id="navProgramm">
 		<a href="./programm/">Programm</a>
 		</li>
-<!--		<li id="navEvents">
+		<li id="navEvents">
 			<a href="./socialevents/">Rahmenprogramm</a>
-		</li>-->
+		</li>
 		<li id="navAnmeldung">
 			<a href="./anmeldung/">Anmeldung</a>
 		</li> 

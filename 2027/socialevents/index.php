@@ -66,7 +66,7 @@ Der Eintritt ist im FOSSGIS-Konferenz-Ticket enthalten. Eine Anmeldung ist erfor
 
 	<h4 id="Kartensammlung" name="Kartensammlung">Besuch der Kartensammlung</h4>
 	<ul>
-	<li>Termin: Donnerstag, 10.03.2027, 9 Uhr</li>
+	<li>Termin: Donnerstag, 11.03.2027, 9 Uhr</li>
 	<li>Beschreibung für TN folgt ...  <a href="../2027/socialevents/exkursionen.php#Kartensammlung" target="exk">[Detailinfos]</a>.</li>
 	</ul>
 

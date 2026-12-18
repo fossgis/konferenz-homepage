@@ -57,8 +57,8 @@
 			</ul>-->
 		</li>
 		<li>Treffpunkt/ Ort:  Brückenstrasse 26, 69120 Heidelberg</li>
-		<li>Betreuung: Lisa 
-		<li>Dauer: xx Minuten</li>
+		<li>Betreuung: Lisa Shkredova
+		<li>Dauer: 90 Minuten</li>
 		<li>Anmeldung erforderlich, Schutzgebühr: 5 EUR</li>
 		<li>Diese Tour folgt der Geschichte der Heidelberger Mapping-Community und ihrer Rolle in der OSM-Forschung. Außerdem schauen wir uns an, wie sich Heidelberg als eine der jüngsten Städte Deutschlands verändert. Studierende und Forschung prägen die Stadt, und auf ehemaligen US-Militärflächen entstehen neue Stadtquartiere. Unterwegs sprechen wir darüber, wie die Menschen diese Veränderungen erleben und was Karten über eine Stadt zeigen können und wo ihre Grenzen liegen.</li></ul>
 
