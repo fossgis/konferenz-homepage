@@ -81,17 +81,29 @@ $vorOrtAusgebucht = false;
 				<td>100 €</td>
 			</tr>
 			<tr>
-				<th>Ermäßigt<br><small>Schüler:innen, Azubis, Freiwilligendienstleistende, Studierende, Rentner:innen, Arbeitslose (mit Nachweis)</small></th>
+				<th>
+					Ermäßigt
+					<small>Schüler:innen, Azubis, Freiwilligendienstleistende, Studierende, Rentner:innen, Arbeitslose (mit Nachweis)</small>
+				</th>
 				<td>140 €</td>
 				<td>30 €</td>
 			</tr>
 			<tr>
-				<th>Beitragende<br><small><a href="./anmeldung/#Kostenfrei">Bedingungen siehe unten</a></small></th>
+				<th>
+					Beitragende
+					<small><a href="./anmeldung/#Kostenfrei">Bedingungen siehe unten</a></small>
+				</th>
 				<td>0 € - 385 €</td>
-				<td>0 €<br><small>nur Community-Ticket</small></td>
+				<td>
+					0 €
+					<small>nur Community-Ticket</small>
+				</td>
 			</tr>
 			<tr>
-				<th>Samstagticket<br><small>nur für den OSM-Samstag und Community Sprint am 13.03.</small></th>
+				<th>
+					Samstagticket
+					<small>nur für den OSM-Samstag und Community Sprint am 13.03.</small>
+				</th>
 				<td>0 €</td>
 				<td>–</td>
 			</tr>
@@ -143,23 +155,38 @@ $vorOrtAusgebucht = false;
 	<table class="extras" aria-label="Zusätzlich buchbare Extras">
 		<tbody>
 			<tr>
-				<th id="Workshop"><b>Workshop, 180 Minuten</b> · Dienstag, 09.03.<br><small>nur mit Konferenzticket vor Ort, keine Ermäßigung, begrenzte Plätze</small></th>
+				<th id="Workshop">
+					Workshop, 180 Minuten
+					<small>Dienstag, 09.03., nur mit Konferenzticket vor Ort, keine Ermäßigung, begrenzte Plätze</small>
+				</th>
 				<td>180 €</td>
 			</tr>
 			<tr>
-				<th><b>Workshop, 90 Minuten</b> · Mittwoch bis Freitag<br><small>nur mit Konferenzticket vor Ort, keine Ermäßigung, begrenzte Plätze</small></th>
+				<th>
+					Workshop, 90 Minuten
+					<small>Mittwoch bis Freitag, nur mit Konferenzticket vor Ort, keine Ermäßigung, begrenzte Plätze</small>
+				</th>
 				<td>130 €</td>
 			</tr>
 			<tr>
-				<th><b>Mittagessen in der Mensa</b>, tageweise<br><small>Vollzeitstudierende 5 € pro Essen</small></th>
+				<th>
+					Mittagessen in der Mensa
+					<small>tageweise, Vollzeitstudierende 5 € pro Essen</small>
+				</th>
 				<td>8,50 € pro Essen</td>
 			</tr>
 			<tr>
-				<th><b><a href="./socialevents/exkursionen.php">Exkursionen</a></b><br><small>begrenzte Plätze</small></th>
+				<th>
+					<a href="./socialevents/exkursionen.php">Exkursionen</a>
+					<small>begrenzte Plätze</small>
+				</th>
 				<td>je nach Angebot</td>
 			</tr>
 			<tr>
-				<th><b><a href="./socialevents/#Abendveranstaltung">Abendveranstaltung</a>, Tagungsband, T-Shirt</b><br><small>nur mit Konferenzticket vor Ort, solange der Vorrat reicht, über eine <a href="https://fossgis.de/verein/spenden/">Spende</a> freuen wir uns</small></th>
+				<th>
+					<a href="./socialevents/#Abendveranstaltung">Abendveranstaltung</a>, Tagungsband, T-Shirt
+					<small>nur mit Konferenzticket vor Ort, solange der Vorrat reicht, über eine <a href="https://fossgis.de/verein/spenden/">Spende</a> freuen wir uns</small>
+				</th>
 				<td>0 €</td>
 			</tr>
 		</tbody>

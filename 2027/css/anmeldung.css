@@ -30,13 +30,16 @@ table.tickets, table.extras { border-collapse: collapse; width: 100%; margin: 1e
 table caption { text-align: left; font-weight: bold; padding-bottom: .4em; }
 table.tickets th, table.tickets td, table.extras th, table.extras td { border-bottom: 1px solid #ddd; padding: .45em .6em; text-align: left; vertical-align: top; }
 table.tickets thead th { border-bottom: 2px solid #ee7f00; }
-table.tickets tbody th, table.extras tbody th { font-weight: normal; }
+table.tickets tbody th { font-weight: normal; }
+table.extras tbody th { font-weight: bold; }
+table.extras th small { font-weight: normal; }
 table.tickets td, table.tickets thead th + th { text-align: center; }
 table.tickets th[colspan] { background: #f4f4f4; font-weight: bold; text-align: left; }
 table.tickets tbody:first-of-type td { font-weight: bold; white-space: nowrap; }
 table.extras td { text-align: right; white-space: nowrap; font-weight: bold; }
 .hinweis, table small { color: #555; }
 table small { font-size: inherit; }
+th > small, td > small { display: block; } /* Zusatzzeile unter dem Zellentext, ersetzt <br> */
 table.tickets td small { font-weight: normal; white-space: normal; }
 @media (max-width: 420px) {
 	table.tickets { font-size: .9em; }
