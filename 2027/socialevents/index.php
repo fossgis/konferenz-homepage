@@ -56,7 +56,7 @@ Der Eintritt ist im FOSSGIS-Konferenz-Ticket enthalten. Eine Anmeldung ist erfor
 	<ul>
 	<li>Ort: Karlstorbahnhof </li>
 	<li>Adresse: Marlene-Dietrich-Platz 3, 69126 Heidelberg</li>
-	<li>Zeit: 19 – 22 Uhr</li>
+	<li>Zeit: 19 – 24 Uhr</li>
  	<li>Angebot: Buffet und Getränke</li>
 	</ul>
    
