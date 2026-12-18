@@ -1,8 +1,7 @@
 <?php
-// $shopOffen blendet Ticketshop und Knöpfe ein, automatisch ab dem Verkaufsstart (deutsche Zeit).
+// $shopOffen blendet Ticketshop und Knöpfe ein, zum Verkaufsstart von Hand auf true setzen.
 // $vorOrtAusgebucht zeigt den Hinweis auf Onlinetickets und Warteliste.
-$verkaufsstart = new DateTimeImmutable('2027-01-07 00:00', new DateTimeZone('Europe/Berlin'));
-$shopOffen = new DateTimeImmutable('now') >= $verkaufsstart;
+$shopOffen = false;
 $vorOrtAusgebucht = false;
 ?>
 <!doctype html>
