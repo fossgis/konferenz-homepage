@@ -59,6 +59,73 @@ figure {
 	color: #727272;
 }
 
+/* Hinweis auf die OpenStreetMap-Schulungen (inc/schulungen.inc):
+   schmaler Streifen, auf breiten Bildschirmen eine Box rechts im Seitenkopf */
+.schulungen {
+	margin-top: 20px;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 2px 14px;
+	box-sizing: border-box;
+	padding: 8px 12px;
+	background: #addc8c;
+	border: 1px solid #97c877;
+	border-radius: 8px;
+	font-size: 14px;
+	line-height: 1.35;
+}
+a.schulungen:link,
+a.schulungen:visited,
+a.schulungen:hover {
+	color: #1f4d1f;
+	text-decoration: none;
+}
+.schulungen .absender {
+	display: flex;
+	align-items: center;
+	gap: 7px;
+	font-size: 13px;
+	font-weight: bold;
+}
+.schulungen strong {
+	font-size: 16px;
+}
+.schulungen .adresse {
+	border-bottom: 2px solid #ee7f00;
+}
+a.schulungen:hover .adresse {
+	border-bottom-color: #1f4d1f;
+}
+.page-header {
+	flex-wrap: wrap;
+}
+.page-header .page-title {
+	flex: 1 1 0;
+	min-width: 0;
+}
+.page-header .schulungen {
+	flex: 1 0 100%;
+	margin-top: 10px;
+}
+@media (min-width: 900px) {
+	.page-header .page-title {
+		/* Obergrenze, damit der Titel neben der Box nicht umbricht */
+		font-size: min(calc(28px + (54 - 28) * ((100vw - 300px) / (1600 - 300))), 56px);
+	}
+	.page-header .schulungen {
+		flex: 0 0 205px;
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 5px;
+		margin: 0 0 0 10px;
+		padding: 12px 14px;
+	}
+	.page-header .schulungen strong {
+		line-height: 1.2;
+	}
+}
+
 nav .main {
 	display: -webkit-box;
 	display: -ms-flexbox;

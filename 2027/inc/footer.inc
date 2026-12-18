@@ -1,3 +1,9 @@
+<?php
+// Schulungshinweis auf Seiten ohne gemeinsamen Kopf (header.inc), nicht auf den Sponsorenseiten
+if (empty($schulungenGezeigt) && basename(dirname($_SERVER['SCRIPT_NAME'])) !== 'sponsor') {
+	include __DIR__ . '/schulungen.inc';
+}
+?>
 <footer>
 	<ul class="main">
 		<li>
