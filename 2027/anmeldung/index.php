@@ -87,7 +87,7 @@ $vorOrtAusgebucht = false;
 			</tr>
 			<tr>
 				<th>Beitragende<br><small><a href="./anmeldung/#Kostenfrei">Bedingungen siehe unten</a></small></th>
-				<td>0 €</td>
+				<td>0 € - 385 €</td>
 				<td>0 €<br><small>nur Community-Ticket</small></td>
 			</tr>
 			<tr>
@@ -151,15 +151,15 @@ $vorOrtAusgebucht = false;
 				<td>130 €</td>
 			</tr>
 			<tr>
-				<th><b>Mittagessen in der Mensa</b>, tageweise<br><small>Vollzeitstudierende 5 € pro Tag</small></th>
-				<td>8,50 € pro Tag</td>
+				<th><b>Mittagessen in der Mensa</b>, tageweise<br><small>Vollzeitstudierende 5 € pro Essen</small></th>
+				<td>8,50 € pro Essen</td>
 			</tr>
 			<tr>
 				<th><b><a href="./socialevents/exkursionen.php">Exkursionen</a></b><br><small>begrenzte Plätze</small></th>
 				<td>je nach Angebot</td>
 			</tr>
 			<tr>
-				<th><b><a href="./socialevents/">Abendveranstaltung</a>, Tagungsband, T-Shirt</b><br><small>nur mit Konferenzticket vor Ort, solange der Vorrat reicht, über eine <a href="https://fossgis.de/verein/spenden/">Spende</a> freuen wir uns</small></th>
+				<th><b><a href="./socialevents/#Abendveranstaltung">Abendveranstaltung</a>, Tagungsband, T-Shirt</b><br><small>nur mit Konferenzticket vor Ort, solange der Vorrat reicht, über eine <a href="https://fossgis.de/verein/spenden/">Spende</a> freuen wir uns</small></th>
 				<td>0 €</td>
 			</tr>
 		</tbody>

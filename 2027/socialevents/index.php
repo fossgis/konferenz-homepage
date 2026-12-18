@@ -50,7 +50,7 @@ Speisekarte: <a href="https://cafe-extrablatt.de/fileadmin/pdf/Speisekarten/Cafe
 	<li>Beschreibung: Auf der geographischen Stadtexkursion werfen wir einen Blick auf Geschichte, Stadtentwicklung, Übertourismus... <a href="../2027/socialevents/exkursionen.php#GeogrStadtfuehrung" target="exk">[Detailinfos]</a>.</li>
 	</ul>
 
-	<h4>Abendveranstaltung </h4>
+	<h4 id="Abendveranstaltung" name="Abendveranstaltung">Abendveranstaltung </h4>
 	<p>Traditionell findet am ersten Abend der FOSSGIS-Konferenz die Abendveranstaltung statt, auch Social Event genannt. 
 Der Eintritt ist im FOSSGIS-Konferenz-Ticket enthalten. Eine Anmeldung ist erforderlich sowie eine finanzielle Beteiligung an den Kosten erwünscht ist.
 	<ul>
