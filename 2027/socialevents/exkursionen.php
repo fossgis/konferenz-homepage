@@ -41,7 +41,7 @@
 			</ul>
 		</li>
 		<li>Treffpunkt/ Ort:  </li>
-		<li>Betreuung:
+		<li>Betreuung:  </li>
 		<li>Dauer: xx Minuten</li>
 		<li>Anmeldung erforderlich, Schutzgebühr: 5 EUR</li>
 		<li>Beschreibung für TN.</li></ul>
@@ -56,8 +56,8 @@
 			<li>Freitag, 12.03.2027, 15:30 Uhr</li>
 			</ul>-->
 		</li>
-		<li>Treffpunkt/ Ort:  Brückenstrasse 26, 69120 Heidelberg</li>
-		<li>Betreuung: Lisa Shkredova
+		<li>Treffpunkt/ Ort: <a href="https://www.openstreetmap.org/?mlat=49.415428&mlon=8.692208#map=19/49.415428/8.692208">Brückenstrasse 26, 69120 Heidelberg</a></li>
+		<li>Betreuung: Lisa Shkredova</li>
 		<li>Dauer: 90 Minuten</li>
 		<li>Anmeldung erforderlich, Schutzgebühr: 5 EUR</li>
 		<li>Diese Tour folgt der Geschichte der Heidelberger Mapping-Community und ihrer Rolle in der OSM-Forschung. Außerdem schauen wir uns an, wie sich Heidelberg als eine der jüngsten Städte Deutschlands verändert. Studierende und Forschung prägen die Stadt, und auf ehemaligen US-Militärflächen entstehen neue Stadtquartiere. Unterwegs sprechen wir darüber, wie die Menschen diese Veränderungen erleben und was Karten über eine Stadt zeigen können und wo ihre Grenzen liegen.</li></ul>
@@ -68,7 +68,7 @@
 		<ul>
 		<li>Mittwoch, 10.03.2027, 15:30 Uhr</li>
 		<li>Treffpunkt/ Ort:  Bismarckplatz <a href="https://www.openstreetmap.org/node/1712794581">an der Spaghettisäule</a></li>
-		<li>Betreuung: Dr. Richard Leiner
+		<li>Betreuung: Dr. Richard Leiner</li>
 		<li>Dauer: 90 Minuten</li>
 		<li>Anmeldung erforderlich, Schutzgebühr: 5 EUR</li>
 		<li>Heidelberg ist Schloss und Romantik - und noch mehr: Auf der geographischen Stadtexkursion werfen wir einen Blick auf Geschichte, Stadtentwicklung, Übertourismus in der Altstadt, den Wissenschaftsstandort, die Hochwassersitzuntion und die lokalen Nachhaltigkeitsdebatten.. und was der Raum sonst noch zu bieten hat.</li></ul>
@@ -79,7 +79,8 @@
 		<ul>
 		<li>Termin: Donnerstag, 11.03.2027, 17:00 Uhr </li>
 		<li>Treffpunkt/ Ort: TBD </li>
-		<li>Betreuung: Levi Szamek
+		<li>Betreuung: Levi Szamek</li>
+		<li>Dauer: Ende offen</li>
 		<li>Bitte eigenen Rechner mitbringen</li>
 		<li>keine Anmeldung erforderlich</li>
 		<li>OpenStreetMap-Daten sind die Grundlage vieler Anwendungen, die wir alltäglich verwenden und wir auf dieser Konferenz bereits gesehen haben. In diesem Mapathon wollen wir die offene Geodatenbank erweitern. Hierfür werden wir vermutlich mit Partnern von Ärzte ohne Grenzen oder dem Roten Kreuz/Halbmond eine bisher nicht gemappte Region auf die Karte bringen.</li></ul>
@@ -91,8 +92,9 @@
 		<h3 id="Schlossfuehrung" name="Schlossfuehrung">Schlossführung Heidelberg</h3>
 		<ul>
 		<li>Termin: Freitag, 12.03.2027 9:30 Uhr</li>
-		<li>Treffpunkt: <a href="https://www.openstreetmap.org/?mlat=49.411726&mlon=8.711726#map=19/49.411726/8.711726" target=_blanck>Kornmarkt Heidelberg</a></li>
-		<li>Betreuung: Jakob Schnell
+		<li>Treffpunkt: <a href="https://www.openstreetmap.org/?mlat=49.411726&mlon=8.711726#map=19/49.411726/8.711726" target="_blank">Kornmarkt Heidelberg</a></li>
+		<li>Betreuung: Jakob Schnell</li>
+		<li>Dauer: 90 Minuten</li>
 		<li>Anmeldung erforderlich, Gebühr: 17,40 EUR</li>
 		<li>Inbegriff deutscher Romantik: Wer diese Führung durch die Innenräume des Heidelberger Schlosses miterlebt hat, weiß, warum die beeindruckende Ruine so viele Besucher begeistert. Erleben Sie die ehemalige Residenz der Kurfürsten von der Pfalz – im 16. und 17. Jahrhundert eines der prächtigsten Schlösser Europas, Anfang des 19. Jahrhundert weltberühmt als Ruine und Sehnsuchtsort der romantischen Dichter.<br>
 Hinweis: Die Exkursion kommt nur ab 20 Anmeldungen zustande. Dies wird am 22.02.2027 kommuniziert.</li></ul>
@@ -104,7 +106,7 @@ Hinweis: Die Exkursion kommt nur ab 20 Anmeldungen zustande. Dies wird am 22.02.
 		<ul>
 		<li>Termin: Freitag, 12.03.2027, 16:45 Uhr
 		<li>Treffpunkt/ Ort: <a href="https://www.openstreetmap.org/?mlat=49.416722&mlon=8.671657#map=19/49.416722/8.671657" target=_blanck> audiMax Treppe Südausgang</a> </li>
-		<li>Betreuung: Till Frankenbach
+		<li>Betreuung: Till Frankenbach</li>
 		<li>Dauer: ca. 120 Minuten</li>
 		<li>Anmeldung erforderlich, Schutzgebühr: 5 EUR</li>
 		<li>Eine Strecke bis zum Start der Wanderung  wird mit ÖPNV zurück gelegt. Die Wanderung führt über die Dossenheimer Schauenburg auf die Oberkante des Schriesheimer Steinbruchs. Am exponierten Aussichtspunkt genießen wir den Sonnenuntergang und machen ein Gruppenfoto. Danach geht es mit einem genussvollen Ausblick auf den Oberrhein Graben an den kurzen Abstieg nach Schrießheim. Da es auf dem Rückweg dunkel wird, bitte eine Kopflampe mitbringen.
@@ -120,7 +122,8 @@ Hinweis: Die Exkursion kommt nur ab 20 Anmeldungen zustande. Dies wird am 22.02.
 		<ul>
 		<li>Termin: Freitag, 12.03.2027, 17:00 Uhr</li>
 		<li>Treffpunkt/ Ort: <a href="https://www.openstreetmap.org/?mlat=49.416722&mlon=8.671657#map=19/49.416722/8.671657" target=_blanck> Südausgang audiMAX</a> </li>
-		<li>Betreuung: Levi Szamek
+		<li>Betreuung: Levi Szamek</li>
+		<li>Dauer: 90 Minuten</li>
 		<li>Anmeldung erforderlich, Schutzgebühr: 5 EUR</li>
 		<li>Die Kartensammlung des Geographischen Instituts der Universität Heidelberg vereint Karten aus nahezu allen Regionen der Welt und zu einer großen thematischen Bandbreite. Die Sammlung wurde vermutlich bereits mit der Institutsgründung 1895 angelegt; heute umfasst die Sammlung schätzungsweise 75.000 bis 100.000 Karten, Für Digitalisierungen steht ein großformatiger Kartenscanner zur Verfügung.</li></ul>
 
