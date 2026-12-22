@@ -52,12 +52,13 @@ Der Mehrwert besteht darin, dass der Arbeitnehmer:in pro Jahr bis zu 5 Tage Bild
 			</li>
 			<li><b>Sachsen-Anhalt</b> - <a href="data/2024-12-03_Bescheid_Anerkennung_Bildungsveranstaltung_Sachsen-Anhalt.pdf">Download Anerkennungsbescheid</a>
 			</li>
+			<li><b>Rheinland-Pfalz</b> -- <a href="data/2026-12-22_Anerkennungsbescheid_Bildungszeit_RP_Bescheid 98152.pdf">Download Anerkennungsbescheid</a>
+			</li> 
 			<li>weitere folgen, sobald Anerkennung da ist</li>	
 			</ul>	
 <!--			<li><b>Niedersachsen</b> - <a href="data/2026-02-03_Anerkennung_Niedersachen_103777_b138717_fossgis e.v..pdf">Download Anerkennungsbescheid</a>, <a href="data/Teilnahmebestaetigung_Bildungszeit_Niedersachsen.pdf">Download Teilnahmebescheinigung</a>.
 			</li>	
-			<li><b>Rheinland-Pfalz</b> -- <a href="data/2026-02-15-Anerkennung_Bildungsveranstaltung_Rheinland-Pfalz.pdf">Download Anerkennungsbescheid</a>
-</li> 
+			
 			
 			<li><b>Schleswig-Holstein</b> - <a href="data/Anerkennungsbescheid_SH_13022026_document1872618.pdf">Download Anerkennungsbescheid</a></li>
 <li><b>Hamburg</b> - <a href="data/Anerkennung _HH_FOSSGIS 2026.pdf">Download Anerkennungsbescheid</a></li>
@@ -69,12 +70,14 @@ Der Mehrwert besteht darin, dass der Arbeitnehmer:in pro Jahr bis zu 5 Tage Bild
 			<h3 id="Antrag" name="Antrag" >im Antragsverfahren</h3>
 <p>Für folgende Bundesländer läuft die Beantragung für die Anerkennung der FOSSGIS-Konferenz als Bildungszeit:</p>
 			<ul>
-			<li><b>Thüringen</b> </li>
+<!--			<li><b>Thüringen</b> </li>-->
 			<li><b>Niedersachsen</b></li>	
-			<li><b>Rheinland-Pfalz</b></li> 
-			<li><b>Sachsen-Anhalt</b></li>
+			<li><b>Hamburg </b></li>
+<!--			<li><b>Rheinland-Pfalz</b></li> -->
+<!--			<li><b>Sachsen-Anhalt</b></li>-->
 			<li><b>Schleswig-Holstein</b></li>
 			<li><b>Sachsen </b></li>
+			<li><b>Mecklenburg-Vorpommern</b> </li>
 
 			</ul>
 
@@ -93,7 +96,6 @@ Der Mehrwert besteht darin, dass der Arbeitnehmer:in pro Jahr bis zu 5 Tage Bild
 			<ul>
 			<li><b>Baden-Württemberg</b> </li>
 			<li><b>Bayern</b></li>
-			<li><b>Mecklenburg-Vorpommern</b> </li>
 			<li><b>Nordrhein-Westfalen</b></li>	
 			</ul>
 
