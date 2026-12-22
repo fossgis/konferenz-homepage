@@ -93,7 +93,7 @@
 		<ul>
 		<li>Termin: Freitag, 12.03.2027 9:30 Uhr</li>
 		<li>Treffpunkt: <a href="https://www.openstreetmap.org/?mlat=49.411726&mlon=8.711726#map=19/49.411726/8.711726" target="_blank">Kornmarkt Heidelberg</a></li>
-		<li>Betreuung: Jakob Schnell</li>
+		<li>Betreuung: Jochen Stier, Veit Ulrich</li>
 		<li>Dauer: 90 Minuten</li>
 		<li>Anmeldung erforderlich, Gebühr: 17,40 EUR</li>
 		<li>Inbegriff deutscher Romantik: Wer diese Führung durch die Innenräume des Heidelberger Schlosses miterlebt hat, weiß, warum die beeindruckende Ruine so viele Besucher begeistert. Erleben Sie die ehemalige Residenz der Kurfürsten von der Pfalz – im 16. und 17. Jahrhundert eines der prächtigsten Schlösser Europas, Anfang des 19. Jahrhundert weltberühmt als Ruine und Sehnsuchtsort der romantischen Dichter.<br>
