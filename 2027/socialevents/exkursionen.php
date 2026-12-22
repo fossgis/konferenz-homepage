@@ -79,7 +79,7 @@
 		<ul>
 		<li>Termin: Donnerstag, 11.03.2027, 17:00 Uhr </li>
 		<li>Treffpunkt/ Ort: TBD </li>
-		<li>Betreuung: Livi Szamek
+		<li>Betreuung: Levi Szamek
 		<li>Bitte eigenen Rechner mitbringen</li>
 		<li>keine Anmeldung erforderlich</li>
 		<li>OpenStreetMap-Daten sind die Grundlage vieler Anwendungen, die wir alltäglich verwenden und wir auf dieser Konferenz bereits gesehen haben. In diesem Mapathon wollen wir die offene Geodatenbank erweitern. Hierfür werden wir vermutlich mit Partnern von Ärzte ohne Grenzen oder dem Roten Kreuz/Halbmond eine bisher nicht gemappte Region auf die Karte bringen.</li></ul>
@@ -120,7 +120,7 @@ Hinweis: Die Exkursion kommt nur ab 20 Anmeldungen zustande. Dies wird am 22.02.
 		<ul>
 		<li>Termin: Freitag, 12.03.2027, 17:00 Uhr</li>
 		<li>Treffpunkt/ Ort: <a href="https://www.openstreetmap.org/?mlat=49.416722&mlon=8.671657#map=19/49.416722/8.671657" target=_blanck> Südausgang audiMAX</a> </li>
-		<li>Betreuung: Livi Szamek
+		<li>Betreuung: Levi Szamek
 		<li>Anmeldung erforderlich, Schutzgebühr: 5 EUR</li>
 		<li>Die Kartensammlung des Geographischen Instituts der Universität Heidelberg vereint Karten aus nahezu allen Regionen der Welt und zu einer großen thematischen Bandbreite. Die Sammlung wurde vermutlich bereits mit der Institutsgründung 1895 angelegt; heute umfasst die Sammlung schätzungsweise 75.000 bis 100.000 Karten, Für Digitalisierungen steht ein großformatiger Kartenscanner zur Verfügung.</li></ul>
 
