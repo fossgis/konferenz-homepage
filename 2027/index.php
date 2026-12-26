@@ -22,7 +22,7 @@
 
             <p>Die FOSSGIS-Konferenz ist im D-A-CH-Raum die führende Konferenz für Freie und Open Source Software für Geoinformationssysteme sowie für die Themen Open Data und OpenStreetMap.</p>
 
-            <p>Die FOSSGIS-Konferenz 2027 wird vom gemeinnützigen <a href="https://www.fossgis.de/">FOSSGIS e.V</a>, der <a href="https://www.openstreetmap.de/">OpenStreetMap Community</a> in Kooperation mit dem mit dem <a href="https://www.geog.uni-heidelberg.de/de">Geographischen Institut</a>, Abt. Geoinformatik der Universität Heidelberg und der <a href="https://heigit.org/de/">HeiGIT gGmbH</a> organisiert und findet auf dem Campus der <a href="https://www.uni-heidelberg.de/de">Universität Heidelberg</a> statt.
+            <p>Die FOSSGIS-Konferenz 2027 wird vom gemeinnützigen <a href="https://www.fossgis.de/">FOSSGIS e.V</a>, der <a href="https://www.openstreetmap.de/">OpenStreetMap Community</a> in Kooperation mit dem <a href="https://www.geog.uni-heidelberg.de/de">Geographischen Institut</a>, Abt. Geoinformatik, der Universität Heidelberg und der <a href="https://heigit.org/de/">HeiGIT gGmbH</a> organisiert und findet auf dem Campus der <a href="https://www.uni-heidelberg.de/de">Universität Heidelberg</a> statt.
 
       <div>    <ul class="tiles">
 				<li class="tile silver">
