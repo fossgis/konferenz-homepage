@@ -107,7 +107,7 @@ Hinweis: Die Exkursion kommt nur ab 20 Anmeldungen zustande. Dies wird am 22.02.
 		<li>Termin: Freitag, 12.03.2027, 16:45 Uhr
 		<li>Treffpunkt/ Ort: <a href="https://www.openstreetmap.org/?mlat=49.416722&mlon=8.671657#map=19/49.416722/8.671657" target=_blanck> audiMax Treppe Südausgang</a> </li>
 		<li>Betreuung: Till Frankenbach</li>
-		<li>Dauer: ca. 120 Minuten</li>
+		<li>Dauer: ca. 2,5 Stunden, 6,5 km, ca. 300 Höhenmeter</li>
 		<li>Anmeldung erforderlich, Schutzgebühr: 5 EUR</li>
 		<li>Eine Strecke bis zum Start der Wanderung  wird mit ÖPNV zurück gelegt. Die Wanderung führt über die Dossenheimer Schauenburg auf die Oberkante des Schriesheimer Steinbruchs. Am exponierten Aussichtspunkt genießen wir den Sonnenuntergang und machen ein Gruppenfoto. Danach geht es mit einem genussvollen Ausblick auf den Oberrhein Graben an den kurzen Abstieg nach Schrießheim. Da es auf dem Rückweg dunkel wird, bitte eine Kopflampe mitbringen.
 		<div style="display: flex; align-items: center; gap: 8px;">
