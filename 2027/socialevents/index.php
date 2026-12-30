@@ -90,7 +90,7 @@ Der Eintritt ist im FOSSGIS-Konferenz-Ticket enthalten. Eine Anmeldung ist erfor
 
 	<h4 id="Wanderung" name="Wanderung">Wanderung zum Schriesheimer Steinbruch</h4>
 		<ul>
-		<li>Termin: Freitag, 12.03.2027, 16:45 Uhr</li>
+		<li>Termin: Freitag, 12.03.2027, 16:00 Uhr</li>
 	<li>Die Wanderung führt über die Dossenheimer Schauenburg auf die Oberkante des Schriesheimer Steinbruchs ...  <a href="../2027/socialevents/exkursionen.php#Wanderung" target="exk">[Detailinfos]</a>.</li>
 	</ul>
 

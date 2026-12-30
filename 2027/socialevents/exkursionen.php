@@ -104,7 +104,7 @@ Hinweis: Die Exkursion kommt nur ab 20 Anmeldungen zustande. Dies wird am 22.02.
 
 		<h3 id="Wanderung" name="Wanderung">Wanderung zum Schriesheimer Steinbruch</h3>
 		<ul>
-		<li>Termin: Freitag, 12.03.2027, 16:45 Uhr
+		<li>Termin: Freitag, 12.03.2027, 16:00 Uhr
 		<li>Treffpunkt/ Ort: <a href="https://www.openstreetmap.org/?mlat=49.416722&mlon=8.671657#map=19/49.416722/8.671657" target=_blanck> audiMax Treppe Südausgang</a> </li>
 		<li>Betreuung: Till Frankenbach</li>
 		<li>Dauer: ca. 2,5 Stunden, 6,5 km, ca. 300 Höhenmeter</li>
